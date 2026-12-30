@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - nonton-clipper-upload</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; color: #111827; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p><strong>Effective Date:</strong> December 30, 2026</p>
+  <p><strong>nonton-clipper-upload</strong> respects user privacy. This application is operated strictly for personal use by the account owner.</p>
+  <h2>Data Collection &amp; Storage</h2>
+  <p>OAuth access tokens and refresh tokens obtained via TikTok Login Kit are stored locally on the owner's device solely to upload video drafts to the owner's TikTok inbox. No personal data, analytics, or media files are sold, shared, or transmitted to third parties.</p>
+  <h2>Data Deletion</h2>
+  <p>The owner may revoke access at any time through TikTok account security settings and delete local token files.</p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service - nonton-clipper-upload</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; color: #111827; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <h1>Terms of Service</h1>
+  <p><strong>Effective Date:</strong> December 30, 2026</p>
+  <p><strong>nonton-clipper-upload</strong> is a private creator utility used solely by its owner to upload locally rendered short-form video drafts to their own TikTok inbox via the official TikTok Content Posting API.</p>
+  <h2>Use of Service</h2>
+  <p>This tool is not offered to the general public and does not provide multi-user hosting, commercial redistribution, or automated spam functionality. All uploaded content remains the sole responsibility of the account owner and complies with TikTok Community Guidelines.</p>
+  <h2>Limitation of Liability</h2>
+  <p>The software is provided "as is" without warranty of any kind.</p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nonton-clipper-upload</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; color: #111827; line-height: 1.6; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>nonton-clipper-upload</h1>
+  <p>Personal video draft uploader tool for Nonton Clipper / Scared Timeline.</p>
+  <ul>
+    <li><a href="./terms.html">Terms of Service</a></li>
+    <li><a href="./privacy.html">Privacy Policy</a></li>
+  </ul>
+</body>
+</html>
